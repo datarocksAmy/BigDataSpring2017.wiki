@@ -62,7 +62,7 @@ Use OpenImg Library to the key-frame images from the Clarifai API.
 * Start doing detail scanned on the image and predict what possible information contains in this image.
 * Print out possible contents in each image in the Console.
 * Output the possible info onto the image.
-
+***
 > [ EXTRA EXAMPLE : Image Annotation ]
 /tab
 > It's only a simple image annotation example.
