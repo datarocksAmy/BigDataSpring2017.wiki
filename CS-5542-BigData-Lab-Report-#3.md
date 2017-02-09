@@ -5,7 +5,7 @@
 ***
 
 ##[ IMPLEMENTATION ]
-* Import needed library & how to access Spark-> `import org.apache.spark.{SparkConf, SparkContext}`
+* Import needed library & access to Spark.
 * Create an object called "LinearRegressionwithSGD" and define main as String Array.
 * Initialize Spark -> setMaster and AppName.
 * Turn off Info Logger for Consolexxx -> Reduce Spark's runtime output. 
@@ -26,7 +26,7 @@
 ## Q2. Implement K-Mean Clustering for the clusters of the chimpanzee's activities. Define your own data sets.
 
 ##[ IMPLEMENTATION ]
-* Import needed library & how to access Spark-> `import org.apache.spark.{SparkConf, SparkContext}`
+* Import needed library & access to Spark.
 * Create an object called "kMeansClustering" and define main as String Array.
 * Initialize Spark -> setMaster and AppName.
 * Turn off Info Logger for Consolexxx -> Reduce Spark's runtime output. 
@@ -45,19 +45,25 @@ Build a simple application to give the summary of a video by using Clarifai API.
 Use OpenImg Library to the key-frame images from the Clarifai API.
 
 
-
 ***
 
-##[ IMPLEMENTATION ]
-* Import needed library & how to access Spark-> `import org.apache.spark.{SparkConf, SparkContext}`
-* Create an object called "TextDataProcess" and define main as String Array.
-* Initialize Spark -> setMaster and AppName
-* Read in text data from an external file  by using sc.**textFile**("textdata.txt")
-* Split and map the texts by words. Using cache to support pulling data sets into a cluster-wide in-memory cache. -> textdata.**flatMap**(line => {line.**split**(" ")}).**map**(word => (word, 1)).**cache**()
-* Shuffling and reducing -> wc.**reduceByKey**(_ + _)
-* Output the result as a text file format and balance the data by repartitioning -> output.**repartition**(1).**saveAsTextFile**("output.txt")
-* Print out the formatted result in the IntelliJ shell -> var s: String = "----------------\n Words : Count \n---------------- \n" result.**foreach** { case (word, count) => { s += word + " : " + count + "\n" }}
-**println**(s)
+##[ IMPLEMENTATION : KeyFrameDetection.java ]
+* Import needed library & how to access Spark, Clarifai API and OpenImj.
+* Create `public class KeyFrameDetection` -> Get all the frames from the video.
+* Frames Extraction: Iterate over video frames. -> `public static void Frames(String path)` & Error handling for outputting the images.
+* Go through all frames and pick out the main frames in this video. -> `public static void MainFrames()` then perform:
+- Shot Transition Detection: Compare SIFT features with adjacent images; common features < Threshold = shot transition
+- Find number of key points.
+* Collect all the main points together and output the results to the mainframe file.
 
+##[ IMPLEMENTATION : ImageAnnotation.java ]
+* Connect the Clarifai API server by using your own API key and access code to get the token.
+* Access mainframes file.
+* Start doing detail scanned on the image and predict what possible information contains in this image.
+* Print out possible contents in each image in the Console.
+* Output the possible info onto the image.
 
-> << Words in **BOLD** are Actions, Transformations, Shuffle Operations Commands. >>
+> EXTRA EXAMPLE : Image Annotation
+> It's only a simple image annotation example.
+> Use the Clarafai API to predict the image "animal.jpg".
+> Output all possible informations on that image and display to the user.
