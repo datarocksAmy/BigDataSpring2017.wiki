@@ -18,7 +18,9 @@
 * Save the Linear Regression Model. -> `model.save(sc, "data\\LinearRegressionChimpanzees")`
 * Load the model. -> `val sameModel = LinearRegressionModel.load(sc, "data\\LinearRegressionChimpanzees")`
 
-> << Words in **BOLD** are Actions, Transformations, Shuffle Operations Commands. >>
+> I also include another way of doing Linear Regression in Scala Class.
+> Person represents chimpanzees for a total of 6. Data sets is the same in the above approach.
+> `Person("Chimpanzee Label", Activity Level, Location X-Axis, Location Y-Axis)`
 
 ***
 ## Q2. Implement K-Mean Clustering for the clusters of the chimpanzee's activities. Define your own data sets.
