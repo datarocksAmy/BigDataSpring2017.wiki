@@ -2,13 +2,24 @@
 ***
 ##[ QUESTION ]
 ## Q1. Build a Linear Regression Model for selected 2 parameters for chimpanzee's daily movement, activities & interactions.
-Define your own data sets.
+## Define your own data sets.
+***
 
+##[ IMPLEMENTATION ]
+* Import needed library & how to access Spark-> `import org.apache.spark.{SparkConf, SparkContext}`
+* Create an object called "LinearRegressionwithSGD" and define main as String Array.
+* Initialize Spark -> setMaster and AppName.
+* Turn off Info Logger for Consolexxx -> Reduce Spark's runtime output. 
+* Read in data from the user defined data set "Chimpanzee_data.data. -> set this dataset for only 6 chimpanzees (Chimpanzee Label, Activity Level, Location X-Axis, Location Y-Axis)
+* Parse the Chimpanzee data.
+* Split data randomly into 95% Training & 5% Testing data.
+* Start building the model by using training data, number of iterations and step size.
+* -> `val model = LinearRegressionWithSGD.train(training, numIterations, stepSize)`
+
+***
+> << Words in **BOLD** are Actions, Transformations, Shuffle Operations Commands. >>
 ## Q2. Implement K-Mean Clustering for the clusters of the chimpanzee's activities. 
-Define your own data sets.
-
-
-
+## Define your own data sets.
 ***
 
 ##[ IMPLEMENTATION ]
