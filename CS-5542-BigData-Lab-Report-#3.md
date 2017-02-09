@@ -25,19 +25,17 @@
 ***
 ## Q2. Implement K-Mean Clustering for the clusters of the chimpanzee's activities. Define your own data sets.
 
-
 ##[ IMPLEMENTATION ]
 * Import needed library & how to access Spark-> `import org.apache.spark.{SparkConf, SparkContext}`
-* Create an object called "TextDataProcess" and define main as String Array.
-* Initialize Spark -> setMaster and AppName
-* Read in text data from an external file  by using sc.**textFile**("textdata.txt")
-* Split and map the texts by words. Using cache to support pulling data sets into a cluster-wide in-memory cache. -> textdata.**flatMap**(line => {line.**split**(" ")}).**map**(word => (word, 1)).**cache**()
-* Shuffling and reducing -> wc.**reduceByKey**(_ + _)
-* Output the result as a text file format and balance the data by repartitioning -> output.**repartition**(1).**saveAsTextFile**("output.txt")
-* Print out the formatted result in the IntelliJ shell -> var s: String = "----------------\n Words : Count \n---------------- \n" result.**foreach** { case (word, count) => { s += word + " : " + count + "\n" }}
-**println**(s)
+* Create an object called "kMeansClustering" and define main as String Array.
+* Initialize Spark -> setMaster and AppName.
+* Turn off Info Logger for Consolexxx -> Reduce Spark's runtime output. 
+* Load data sets from "chimapanzee_KmreanData.txt" (Activity Level, Location X-Axis, Location Y-Axis ) & parse the data
+* Set number of clusters and iterations then cluster the data into 2 classes using K-Means. -> `val clusters = KMeans.train(parsedData, numClusters, numIterations)`
+* Evaluate clustering by computing Within Set Sum of Squared Errors (WSSSE) -> `val WSSSE = clusters.computeCost(parsedData)`
+* Make predictions based on training data in the cluster. -> `clusters.predict(parsedData).zip(parsedData).foreach(f=>println(f._2,f._1))`
+* Save the file "KMeansModelChimpanzee" and load the model. -> `clusters.save(sc, "data/KMeansModelChimpanzee")`
 
-> << Words in **BOLD** are Actions, Transformations, Shuffle Operations Commands. >>
 
 ***
 # Clarifai API - Video Annotation
