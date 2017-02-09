@@ -14,7 +14,10 @@
 * Parse the Chimpanzee data.
 * Split data randomly into 95% Training & 5% Testing data.
 * Start building the model by using training data, number of iterations and step size.
-* -> `val model = LinearRegressionWithSGD.train(training, numIterations, stepSize)`
+-> `val model = LinearRegressionWithSGD.train(training, numIterations, stepSize)`
+* Evaluate the model based on the training samples/testing samples and calculate the training mean squared error.
+* Save the Linear Regression Model. -> `model.save(sc, "data\\LinearRegressionChimpanzees")`
+* Load the model. -> `val sameModel = LinearRegressionModel.load(sc, "data\\LinearRegressionChimpanzees")`
 
 ***
 > << Words in **BOLD** are Actions, Transformations, Shuffle Operations Commands. >>
