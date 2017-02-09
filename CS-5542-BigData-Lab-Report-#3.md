@@ -24,7 +24,7 @@
 ***
 ## Q2. Implement K-Mean Clustering for the clusters of the chimpanzee's activities. 
 ## Define your own data sets.
-***
+
 
 ##[ IMPLEMENTATION ]
 * Import needed library & how to access Spark-> `import org.apache.spark.{SparkConf, SparkContext}`
@@ -37,11 +37,11 @@
 * Print out the formatted result in the IntelliJ shell -> var s: String = "----------------\n Words : Count \n---------------- \n" result.**foreach** { case (word, count) => { s += word + " : " + count + "\n" }}
 **println**(s)
 
-
 > << Words in **BOLD** are Actions, Transformations, Shuffle Operations Commands. >>
 
-# Clarifai API - Video Annotation
 ***
+# Clarifai API - Video Annotation
+
 ##[ QUESTION ]
 Build a simple application to give the summary of a video by using Clarifai API.
 Use OpenImg Library to the key-frame images from the Clarifai API.
