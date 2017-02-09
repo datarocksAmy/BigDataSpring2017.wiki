@@ -1,8 +1,7 @@
 # SPARK PROGRAMMING - Machine Learning Tasks : Chimpanzee's Daily Activities
 ***
 ##[ QUESTION ]
-## Q1. Build a Linear Regression Model for selected 2 parameters for chimpanzee's daily movement, activities & interactions.
-## Define your own data sets.
+## Q1. Build a Linear Regression Model for selected 2 parameters for chimpanzee's daily movement, activities & interactions. Define your own data sets.
 ***
 
 ##[ IMPLEMENTATION ]
@@ -22,8 +21,7 @@
 > << Words in **BOLD** are Actions, Transformations, Shuffle Operations Commands. >>
 
 ***
-## Q2. Implement K-Mean Clustering for the clusters of the chimpanzee's activities. 
-## Define your own data sets.
+## Q2. Implement K-Mean Clustering for the clusters of the chimpanzee's activities. Define your own data sets.
 
 
 ##[ IMPLEMENTATION ]
