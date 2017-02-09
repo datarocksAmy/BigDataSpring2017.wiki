@@ -66,9 +66,7 @@ Use OpenImg Library to the key-frame images from the Clarifai API.
 ***
 
 > [ EXTRA EXAMPLE : Image Annotation ]
-
-**
-
+> --------------------------------------------------------------------------------
 > A simple image annotation example.
 > Use the Clarafai API to predict the image "animal.jpg".
 > Output all possible informations on that image and display to the user.
