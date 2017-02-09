@@ -19,8 +19,9 @@
 * Save the Linear Regression Model. -> `model.save(sc, "data\\LinearRegressionChimpanzees")`
 * Load the model. -> `val sameModel = LinearRegressionModel.load(sc, "data\\LinearRegressionChimpanzees")`
 
-***
 > << Words in **BOLD** are Actions, Transformations, Shuffle Operations Commands. >>
+
+***
 ## Q2. Implement K-Mean Clustering for the clusters of the chimpanzee's activities. 
 ## Define your own data sets.
 ***
