@@ -5,7 +5,7 @@ Write a spark program with an interesting use case using text data as the input 
 
 Present your use case in map reduce paradigm as shown below ( for word count ).
 
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/Overall%20MapReduce%20word%20count%20process.png)
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%232/Overall%20MapReduce%20word%20count%20process.png)
 
 
 ***
