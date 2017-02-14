@@ -9,8 +9,8 @@
 
 
 > < DATASET >
-> 
-> 
+> Training Data: BubbleTea x 40 | Chocolate x 30 | Coffee x 30 | MochaTea x 40 | ShavedIce x 30 ||
+> Test Data: 5 for each category.
 
 
 ***
