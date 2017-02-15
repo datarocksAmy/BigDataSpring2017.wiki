@@ -36,8 +36,8 @@
 
 ***
 ##[ The Purpose of Image Classification ]
-> Determine if the training data is sufficient.
-> Whether the training error is low. (Take out noise in the data)
-> Whether the result of the classifier will be too complicated to build a model.
-> Utilize a relative small set of data for large amount of processing & obtain more training along the way. 
-> For further prediction.
+* Determine if the training data is sufficient.
+* Whether the training error is low. (Take out noise in the data)
+* Whether the result of the classifier will be too complicated to build a model.
+* Utilize a relative small set of data for large amount of processing & obtain more training along the way. 
+* For further prediction.
