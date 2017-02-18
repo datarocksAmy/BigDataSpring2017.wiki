@@ -14,6 +14,7 @@
 ## [ QUESTION ]
 ## Write a client application using the Spark API to connecting between Spark and your client. Your client can be either Web application or Android application. Refer to Tutorial 5 Spark API tutorial.
 
+***
 ##[ IMPLEMENTATION ]
 * 
 
