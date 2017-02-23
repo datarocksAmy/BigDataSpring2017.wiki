@@ -26,8 +26,15 @@
 * Run the above process from the client side.
 * Generate Confusion Matrix & print out the accuracy of the model. 
 
+> < DATASET >
+> Training Data: BubbleTea x 40 | Chocolate x 30 | Coffee x 30 | MochaTea x 40 ||
+> Test Data: 4 for each category.
 
-
+> < PURPOSE OF IMAGE CLASSIFICATION PROBLEM >
+> Obtain/extract features and keypoints from training data sets.
+> Build up model & provide learning mechanism for the machine.
+> Label data sets so we can use them to do further predictions.
+> Goal: best accuracy from training+testing data sets without clashing into problems such as overfitting.
 ***
 # Client Application - Spark API
 ## [ QUESTION ]
