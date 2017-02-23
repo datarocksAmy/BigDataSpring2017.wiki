@@ -42,10 +42,12 @@
 
 ***
 ##[ IMPLEMENTATION ]
-* 
-
+* Run Spark Program for identifying images using user defined data sets in real-time. ( Models are all set. )
+* Connect the server with client using superstatic from command line.
+* Copy and paste the link to google Chrome using JetBrain's extension to run & connect Spark Program.
 
 ***
+
 # Google Conversion Actions API
 
 ##[ QUESTION ]
@@ -55,7 +57,10 @@ Build a simple application to have a conversion using Google Conversation Action
 ***
 
 ##[ IMPLEMENTATION ]
-* 
+* Run Spark Program for identifying images using user defined data sets in real-time. ( Models are all set. )
+* Connect the server with client using superstatic from command line.
+* Copy and paste the link to google Chrome using JetBrain's extension to run & connect Spark Program.
+
 
 ***
 
