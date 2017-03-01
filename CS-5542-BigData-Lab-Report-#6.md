@@ -1,6 +1,5 @@
 # SPARK PROGRAMMING - Machine Learning Tasks : Fuzzy Classification + Object Detection Task (Decision Tree + Random Forest)
 
-***
 ##[ QUESTION ]
 ## Create your own dataset for Image Classification/Object Detection Problem. Handle fuzzy classification/object detection task using at least two classification algorithms. Report accuracy and confusion matrix obtained.
 ***
@@ -21,3 +20,9 @@
 
 > ###< Result for Image >
 > The accuracy is low for a couple of reasons: the video is not long enough to gather enough training features. Too much noise in the video ( Lots of objects shifting and changing ). Thus, if we want to improve the accuracy in detecting images in my dataset, I need to find a video that is long enough and pure enough to have a solid feature training.
+
+***
+# Android Application with Clarifei API and Spark API
+
+##[ QUESTION ]
+## Create your own dataset for Image Classification/Object Detection Problem. Handle fuzzy classification/object detection task using at least two classification algorithms. Report accuracy and confusion matrix obtained.
