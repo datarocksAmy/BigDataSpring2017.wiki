@@ -14,10 +14,10 @@
 > ###< DATASET >
 > Chameleon, Fish, Peacock, Polar Bear and Sea. ( Only select some of them show up in the video. )
 
-> < Approach >
+> ###< Approach >
 > Process the videos with SIFT and train the data sets and obtain features from the clip.
 > Get the features from the images so we can have some training data.
 > Test out images based on its category and build up models.
 
-> < Result for Image >
+> ###< Result for Image >
 > The accuracy is low for a couple of reasons: the video is not long enough to gather enough training features. Too much noise in the video ( Lots of objects shifting and changing ). Thus, if we want to improve the accuracy in detecting images in my dataset, I need to find a video that is long enough and pure enough to have a solid feature training.
