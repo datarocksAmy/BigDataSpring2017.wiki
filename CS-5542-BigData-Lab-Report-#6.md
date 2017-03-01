@@ -2,7 +2,6 @@
 
 ##[ QUESTION ]
 ## Create your own dataset for Image Classification/Object Detection Problem. Handle fuzzy classification/object detection task using at least two classification algorithms. Report accuracy and confusion matrix obtained.
-***
 
 ##[ IMPLEMENTATION ]
 * Object Detection - Generate Key points and features from the video clip. Train each image set by the its individual image.
@@ -25,4 +24,7 @@
 # Android Application with Clarifei API and Spark API
 
 ##[ QUESTION ]
-## Create your own dataset for Image Classification/Object Detection Problem. Handle fuzzy classification/object detection task using at least two classification algorithms. Report accuracy and confusion matrix obtained.
+## Write an Android Application: Image classification(fuzzy) & Object detection through a) Spark API. b) Clarifei API
+
+##[ IMPLEMENTATION ]
+* 
