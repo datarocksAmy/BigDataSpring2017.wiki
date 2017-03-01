@@ -14,7 +14,6 @@
 > < DATASET >
 > Chameleon, Fish, Peacock, Polar Bear and Sea. ( Only select some of them show up in the video. )
 
-***
 > < Approach >
 > Process the videos with SIFT and train the data sets and obtain features from the clip.
 > Get the features from the images so we can have some training data.
