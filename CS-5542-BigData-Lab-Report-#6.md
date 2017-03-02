@@ -27,4 +27,7 @@
 ## Write an Android Application: Image classification(fuzzy) & Object detection through a) Spark API. b) Clarifei API
 
 ##[ IMPLEMENTATION ]
-* 
+* Create UI Interface for client - buttons, text box for showing the result of certain image, an image box to scan
+* Build up app to connect with API for Spark and Clarifei.
+
+> Side-note: Not quite taking out all the errors yet.
