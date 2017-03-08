@@ -22,7 +22,10 @@
 > ###< DATASET >
 > [Forest File from UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Forest+Fires)
 
-> ###< Approach >
+> ###< APPROACH >
+> 
+
+> ###< RESULTS >
 > 
 
 ##[ QUESTION ]
