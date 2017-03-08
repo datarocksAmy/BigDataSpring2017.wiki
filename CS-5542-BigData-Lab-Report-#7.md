@@ -38,7 +38,7 @@
 > <br>
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Testing%20Result.png)<br><br>
 
-***
+**
 
 > * TensorFlow Final Result
 > <br>
