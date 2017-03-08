@@ -1,4 +1,4 @@
-# TensorFlow PROGRAMMING - Linear Regression + Training Cost Plot
+``# TensorFlow PROGRAMMING - Linear Regression + Training Cost Plot
 
 ##[ QUESTION ]
 ## Implement linear regression for dataset that is not covered in class.
@@ -20,7 +20,7 @@
 > * Calculate Testing cost and Absolute Mean Square Loss Difference.
 
 > ###< DATASET >
-> <a href:"https://archive.ics.uci.edu/ml/datasets/Forest+Fires">Forest Fires from UCI Machine Learning Repository<\a>
+> [Forest File from UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Forest+Fires)
 
 > ###< Approach >
 > 
