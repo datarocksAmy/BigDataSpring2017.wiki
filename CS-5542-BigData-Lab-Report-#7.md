@@ -14,5 +14,5 @@
 ##[ QUESTION ]
 ## Plot Training Cost using Matplotlib in python.
 ##
-<br>
+> <br>
 ![](https://github.com/datarocksAmy/BigDataProject/blob/master/Project%20Report%201/Documentation/Screenshots/default-results.png)<br><br>
