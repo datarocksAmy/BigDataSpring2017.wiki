@@ -1,4 +1,4 @@
-# TensorFlow PROGRAMMING - Linear Regression + Training Cost Plot + Cross-Validation
+# TensorFlow PROGRAMMING - Linear Regression + Training Cost Plot
 
 ##[ QUESTION ]
 ## Implement linear regression for dataset that is not covered in class.
