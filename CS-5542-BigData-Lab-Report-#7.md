@@ -1,4 +1,4 @@
-# TensorFlow PROGRAMMING - Linear Regression + Training Cost Plot
+# TensorFlow PROGRAMMING - Linear Regression + Training/Testing Cost
 
 ##[ QUESTION ]
 ## Implement linear regression for dataset that is not covered in class.
