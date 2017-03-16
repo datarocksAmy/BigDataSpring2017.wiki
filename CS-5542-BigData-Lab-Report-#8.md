@@ -27,7 +27,7 @@
 ##[ RESULTS ]
 > * Cross Entropy Scalars
 > <br>
->![](https://github.com/datarocksAmy/MontePython/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/Cross_Entropy_Scalars.png)<br><br>
+![](https://github.com/datarocksAmy/MontePython/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/Cross_Entropy_Scalars.png)<br><br>
 
 > ***
 
