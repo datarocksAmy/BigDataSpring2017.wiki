@@ -1,5 +1,5 @@
 # TensorFlow PROGRAMMING - Softmax + Gradient Descent Algorithm
-##[ QUESTION ]
+## [ QUESTION ]
 ## Implement SoftMax Classification for Image Dataset that is not covered in class. Report Accuracy. 
 ## Visulizations(Tensor Board): Training and Testing.
 
@@ -27,66 +27,68 @@
 ##[ RESULTS ]
 > * Cross Entropy Scalars
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Training%20Cost.png)<br><br>
+>![](https://github.com/datarocksAmy/MontePython/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/Cross_Entropy_Scalars.png)<br><br>
 
 > ***
 
 > * Bias Distribution
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Training%20Cost.png)<br><br>
+>![](https://github.com/datarocksAmy/MontePython/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/Bias_Distributions.png)<br><br>
 
 > ***
 
 > * Bias Histogram
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Testing%20Result.png)<br><br>
+>![](https://github.com/datarocksAmy/MontePython/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/Bias_Hist.png)<br><br>
 
 >***
 
 > * Cross Distribution
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Training%20Cost.png)<br><br>
+>![](https://github.com/datarocksAmy/MontePython/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/Cross_hist_Dist.png)<br><br>
 
 > ***
 
 > * Cross Histogram
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Testing%20Result.png)<br><br>
+>![](https://github.com/datarocksAmy/MontePython/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/Cross_Hist.png)<br><br>
 
 >***
 
 > * Weight Distribution
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Training%20Result.png)<br><br>
+>![](https://github.com/datarocksAmy/MontePython/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/weights_Dist.png)<br><br>
 
 >***
 
 > * Wieght Histogram
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Testing%20Result.png)<br><br>
+>![](https://github.com/datarocksAmy/MontePython/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/Weights_Hist.png)<br><br>
 
 >***
 
-> * Max Weight Distribution
+> * Max Weight Histogram
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Training%20Result.png)<br><br>
+>![](https://github.com/datarocksAmy/MontePython/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/max_weight_Hist.png)<br><br>
 
 >***
 
 > * SoftMax Graph
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Testing%20Result.png)<br><br>
+>![](https://github.com/datarocksAmy/MontePython/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/graph_run%3D.png)<br><br>
 
 >***
 
 > * SoftMax Accuracy
 
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/TensorFlow%20Result.png)<br><br>
+>![](https://github.com/datarocksAmy/MontePython/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/SoftMax%20Accuracy.png)<br><br>
+
+>***
 
 # Google Cardboard
-##[ QUESTION ]
+## [ QUESTION ]
 ## Develop a Cardboard App that is relevant to your own project.
 ## User input event handling.
 
-> ! I need more time to figure this one out!... : S
+> ! I haven't quite figured this one out yet!... : S
