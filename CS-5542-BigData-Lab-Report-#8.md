@@ -4,27 +4,24 @@
 ## Visulizations(Tensor Board): Training and Testing.
 
 ##[ IMPLEMENTATION ]
-> * Set up training datasets x & y.
-> * Create symbolic variables ( Inputs for tf Graph ).
-> * Create a shared variable for the weight matrix ( Set Model Weights & Bias ).
-> * Prediction function ( Build a Linear Model ).
-> * Cost & Optimizer - Reduce error to improve accuracy.
-> * Calculate Mean Squared Error.
-> * Gradient Descent Optimizer - Build an optimizer to min cost and fit line into to data.
-> * Initialize the session & local variables.
-> * Launch the graph in a session.
-> * Initialize the variables.
-> * Start training data by using the feed dictionary in python.
-> * Plot the Training Cost graph.
-> * Input test data to do the Mean Square Loss Comparison.
-> * Calculate Testing cost and Absolute Mean Square Loss Difference.
+> * Import CIFAR-10 data using data_helpers.py to unpack.
+> * Connect tensorflow and python.
+> * Input Place Holders for labels and bias.
+> * Set weights and bias.
+> * Run Softmax function.
+> * Create different layers to add them together.
+> * Cross Entropy calculating.
+> * Train using gradient descent.
+> * Save summaries for visualization.
+> * Merge all summaries into one op.
+> * FileWriter to graph in tensorboard.
+> * Train data for 1000 steps.
+> * Save the snapshot of the trained model for testing.
+> * Restore the trained model for testing.
+> * Calculate the accuracy of the model & plot the graph on tensor board.
 
 > ###< DATASET >
 > [The CIFAR-10 DATASET](https://www.cs.toronto.edu/~kriz/cifar.html)
-
-> ###< APPROACH >
-> I split the datasets into 85% training and 15% testing and ran the linear regression, optimization using tensorflow in python.
-> There is still a lot of noise in the data so the Absolute Mean Square Difference between training and testing is still high. Some ways to improve is to retrain the data and adjust based on the testing result so the accuracy can be improved. From training and testing plot, we can see that the data is improving (Error is less than the raw data) but still not good enough. There is definitely more training to be done!
 
 
 ##[ RESULTS ]
@@ -90,4 +87,6 @@
 # Google Cardboard
 ##[ QUESTION ]
 ## Develop a Cardboard App that is relevant to your own project.
-## User input even handling.
+## User input event handling.
+
+> ! I need more time to figure this one out!... :samoa: 
