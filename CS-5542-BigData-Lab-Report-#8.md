@@ -28,25 +28,61 @@
 
 
 ##[ RESULTS ]
-> * Training Cost
+> * Cross Entropy Scalars
 > <br>
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Training%20Cost.png)<br><br>
 
 > ***
 
-> * Training Result
+> * Bias Distribution
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Training%20Result.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Training%20Cost.png)<br><br>
 
->***
+> ***
 
-> * Testing Result
+> * Bias Histogram
 > <br>
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Testing%20Result.png)<br><br>
 
 >***
 
-> * TensorFlow Final Result
+> * Cross Distribution
+> <br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Training%20Cost.png)<br><br>
+
+> ***
+
+> * Cross Histogram
+> <br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Testing%20Result.png)<br><br>
+
+>***
+
+> * Weight Distribution
+> <br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Training%20Result.png)<br><br>
+
+>***
+
+> * Wieght Histogram
+> <br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Testing%20Result.png)<br><br>
+
+>***
+
+> * Max Weight Distribution
+> <br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Training%20Result.png)<br><br>
+
+>***
+
+> * SoftMax Graph
+> <br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/Testing%20Result.png)<br><br>
+
+>***
+
+> * SoftMax Accuracy
 
 > <br>
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%237/Documentation/TensorFlow%20Result.png)<br><br>
