@@ -1,6 +1,7 @@
 # TensorFlow PROGRAMMING - Softmax + Gradient Descent Algorithm
 ##[ QUESTION ]
-## Implement linear regression for dataset that is not covered in class.
+## Implement SoftMax Classification for Image Dataset that is not covered in class. Report Accuracy. 
+## Visulizations(Tensor Board): Training and Testing.
 
 ##[ IMPLEMENTATION ]
 > * Set up training datasets x & y.
@@ -19,7 +20,7 @@
 > * Calculate Testing cost and Absolute Mean Square Loss Difference.
 
 > ###< DATASET >
-> [Forest File from UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Forest+Fires)
+> [The CIFAR-10 DATASET](https://www.cs.toronto.edu/~kriz/cifar.html)
 
 > ###< APPROACH >
 > I split the datasets into 85% training and 15% testing and ran the linear regression, optimization using tensorflow in python.
