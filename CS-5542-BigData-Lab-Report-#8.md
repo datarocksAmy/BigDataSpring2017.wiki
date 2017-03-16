@@ -89,4 +89,4 @@
 ## Develop a Cardboard App that is relevant to your own project.
 ## User input event handling.
 
-> ! I need more time to figure this one out!... :samoa: 
+> ! I need more time to figure this one out!... : S
