@@ -3,21 +3,12 @@
 ## Implement a CNN model for image classification for the datasets relevant to the project. Report accuracy. Visualizations(Tensor Board): Training and Testing.
 
 ##[ IMPLEMENTATION ]
-> * Import CIFAR-10 data using data_helpers.py to unpack.
-> * Connect tensorflow and python.
-> * Input Place Holders for labels and bias.
-> * Set weights and bias.
-> * Run Softmax function.
-> * Create different layers to add them together.
-> * Cross Entropy calculating.
-> * Train using gradient descent.
-> * Save summaries for visualization.
-> * Merge all summaries into one op.
-> * FileWriter to graph in tensorboard.
-> * Train data for 1000 steps.
-> * Save the snapshot of the trained model for testing.
-> * Restore the trained model for testing.
-> * Calculate the accuracy of the model & plot the graph on tensor board.
+> Re-scale raw images into same pixel sizes, label and build vectors based on datasets. ( 100 X 100 pixel in this project )
+> Split data into Test and Training. 70% Training and 30% for Testing.
+> Since we have a small datasets for three of Kansas City Fountains, I set the 10 Testing Images for each group.
+> The rest of the image goes to training.
+> Run 400 iterations to build the CNN model.
+
 
 > ###< DATASET >
 > [3 Kansas City Fountains](https://www.dropbox.com/sh/tsxmoym5hiwy8t4/AACv5m80d5OiKLx4HM3V0vkTa?dl=0)
@@ -81,6 +72,5 @@
 >***
 
 # Visual Question Answering
-## [ QUESTION ]
 ## 
 
