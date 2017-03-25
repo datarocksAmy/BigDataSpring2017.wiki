@@ -72,5 +72,6 @@
 >***
 
 # Visual Question Answering
-## 
+> I haven't been able to work the Heroku and the conversation API for our own KC Fountain Dataset in time!
+> Only put the code up but doesn't have any screenshots yet.
 
