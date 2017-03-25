@@ -1,7 +1,6 @@
 # TensorFlow PROGRAMMING - CNN
 ## [ QUESTION ]
-## Implement a CNN model for image classification for the datasets relevant to the project. Report accuracy.
-## Visulizations(Tensor Board): Training and Testing.
+## Implement a CNN model for image classification for the datasets relevant to the project. Report accuracy. Visualizations(Tensor Board): Training and Testing.
 
 ##[ IMPLEMENTATION ]
 > * Import CIFAR-10 data using data_helpers.py to unpack.
@@ -25,9 +24,10 @@
 
 
 ##[ RESULTS ]
-> * Cross Entropy Scalars
+Final Accuracy for 400 Steps : 33%  
+> * Accuracy
 > <br>
-![]()<br><br>
+![https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%239/Tensorflow/Documentation/Accuracy_Hist.png]()<br><br>
 
 > ***
 
