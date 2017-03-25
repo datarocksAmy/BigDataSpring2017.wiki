@@ -21,7 +21,7 @@
 > * Calculate the accuracy of the model & plot the graph on tensor board.
 
 > ###< DATASET >
-> [The CIFAR-10 DATASET](https://www.cs.toronto.edu/~kriz/cifar.html)
+> [3 Kansas City Fountains](https://www.dropbox.com/sh/tsxmoym5hiwy8t4/AACv5m80d5OiKLx4HM3V0vkTa?dl=0)
 
 
 ##[ RESULTS ]
