@@ -1,10 +1,10 @@
 # SPARK PROGRAMMING - Machine Learning Tasks : Image Classification (Exclude Decision Tree)
 ***
-##[ QUESTION ]
+## [ QUESTION ]
 ## Define your own data sets for Image Classification Problem. Use the workflow as discussed in the Tutorial 4 Session using any classification algorithm(e.g. Random Forest, Naive Bayes...) excluding Decision Tree. Report the accuracy and Confusion Matrix Obtained.
 ***
 
-##[ IMPLEMENTATION ]
+## [ IMPLEMENTATION ]
 * Import needed library & access to Spark.
 * Create a vector for cluster. Declare a list of categories for images.
 * Start extracting information from training data sets.
@@ -45,7 +45,7 @@
 ## Write a client application using the Spark API to connecting between Spark and your client. Your client can be either Web application or Android application. Refer to Tutorial 5 Spark API tutorial.
 
 ***
-##[ IMPLEMENTATION ]
+## [ IMPLEMENTATION ]
 * Run Spark Program for identifying images using user defined data sets in real-time. ( Models are all set. )
 * Connect the server with client using superstatic from command line.
 * Copy and paste the link to google Chrome using JetBrain's extension to run & connect Spark Program.
@@ -54,13 +54,13 @@
 
 # Google Conversion Actions API
 
-##[ QUESTION ]
+## [ QUESTION ]
 Build a simple application to have a conversion using Google Conversation Actions API about the summary you had generated about your video. Refer to Tutorial 5 Conversion Actions API tutorial.
 
 
 ***
 
-##[ IMPLEMENTATION ]
+## [ IMPLEMENTATION ]
 * Run Spark Program for identifying images using user defined data sets in real-time. ( Models are all set. )
 * Connect the server with client using superstatic from command line.
 * Copy and paste the link to google Chrome using JetBrain's extension to run & connect Spark Program.
