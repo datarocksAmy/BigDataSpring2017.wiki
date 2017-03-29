@@ -19,6 +19,10 @@
 > 
 > ### Final Accuracy for 200 Steps : 92.3% !!!
 >![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Confusion%20Matrix.png)<br><br>
+
+> ### Legends for the following graph
+>![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/t%2Bv.png)<br><br>
+
 > * Accuracy
 >![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Accuracy_Scalars.png)<br><br>
 
