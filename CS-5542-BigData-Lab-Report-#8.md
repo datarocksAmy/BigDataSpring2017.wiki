@@ -3,7 +3,7 @@
 ## Implement SoftMax Classification for Image Dataset that is not covered in class. Report Accuracy. 
 ## Visulizations(Tensor Board): Training and Testing.
 
-##[ IMPLEMENTATION ]
+## [ IMPLEMENTATION ]
 > * Import CIFAR-10 data using data_helpers.py to unpack.
 > * Connect tensorflow and python.
 > * Input Place Holders for labels and bias.
@@ -20,38 +20,38 @@
 > * Restore the trained model for testing.
 > * Calculate the accuracy of the model & plot the graph on tensor board.
 
-> ###< DATASET >
+> ### < DATASET >
 > [The CIFAR-10 DATASET](https://www.cs.toronto.edu/~kriz/cifar.html)
 
 
-##[ RESULTS ]
+## [ RESULTS ]
 > * Cross Entropy Scalars
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/Cross_Entropy_Scalars.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2308/Tensorflow/Documentation/Cross_Entropy_Scalars.png)<br><br>
 
 > ***
 
 > * Bias Distribution
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/Bias_Distributions.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2308/Tensorflow/Documentation/Bias_Distributions.png)<br><br>
 
 > ***
 
 > * Bias Histogram
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/Bias_Hist.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2308/Tensorflow/Documentation/Bias_Hist.png)<br><br>
 
 >***
 
 > * Cross Distribution
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/Cross_hist_Dist.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2308/Tensorflow/Documentation/Cross_hist_Dist.png)<br><br>
 
 > ***
 
 > * Cross Histogram
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/Cross_Hist.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2308/Tensorflow/Documentation/Cross_Hist.png)<br><br>
 
 >***
 
@@ -63,26 +63,26 @@
 
 > * Wieght Histogram
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/Weights_Hist.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2308/Tensorflow/Documentation/Weights_Hist.png)<br><br>
 
 >***
 
 > * Max Weight Histogram
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/max_weight_Hist.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2308/Tensorflow/Documentation/max_weight_Hist.png)<br><br>
 
 >***
 
 > * SoftMax Graph
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/graph_run%3D.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2308/Tensorflow/Documentation/graph_run%3D.png)<br><br>
 
 >***
 
 > * SoftMax Accuracy
 
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%238/Tensorflow/Documentation/SoftMax%20Accuracy.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2308/Tensorflow/Documentation/SoftMax%20Accuracy.png)<br><br>
 
 >***
 
