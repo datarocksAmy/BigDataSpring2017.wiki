@@ -31,7 +31,6 @@
 > ***
 
 > * Activation
-> <br>
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Activations_Dist.png)<br><br>
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Activations_Hist.png)<br><br>
 
