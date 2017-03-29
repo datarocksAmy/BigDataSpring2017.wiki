@@ -1,10 +1,10 @@
 # SPARK PROGRAMMING - Machine Learning Tasks : Image Classification ( Decision Tree Algorithm )
 ***
-##[ QUESTION ]
+## [ QUESTION ]
 ## Create your own dataset for Image Classification Problem. Use the workflow as discussed in the Tutorial 4 Session using Decision Tree Algorithm. Report the accuracy and confusion matrix obtained. Include a brief description of your dataset and purpose behind image classification problem.
 ***
 
-##[ IMPLEMENTATION ]
+## [ IMPLEMENTATION ]
 * Import needed library & access to Spark.
 * Create a vector for cluster. Declare a list of categories for images.
 * Start extracting information from training data sets.
@@ -35,7 +35,7 @@
 
 
 ***
-##[ The Purpose of Image Classification ]
+## [ The Purpose of Image Classification ]
 * Determine if the training data is sufficient.
 * Whether the training error is low. (Take out noise in the data)
 * Whether the result of the classifier will be too complicated to build a model.
