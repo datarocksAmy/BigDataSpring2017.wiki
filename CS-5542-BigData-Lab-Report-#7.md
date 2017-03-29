@@ -1,9 +1,9 @@
 # TensorFlow PROGRAMMING - Linear Regression + Training/Testing Cost
 
-##[ QUESTION ]
+## [ QUESTION ]
 ## Implement linear regression for dataset that is not covered in class.
 
-##[ IMPLEMENTATION ]
+## [ IMPLEMENTATION ]
 > * Set up training datasets x & y.
 > * Create symbolic variables ( Inputs for tf Graph ).
 > * Create a shared variable for the weight matrix ( Set Model Weights & Bias ).
@@ -30,23 +30,23 @@
 ##[ RESULTS ]
 > * Training Cost
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2307/Documentation/Training%20Cost.png)<br><br>
+>![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2307/Documentation/Training%20Cost.png)<br><br>
 
 > ***
 
 > * Training Result
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2307/Documentation/Training%20Result.png)<br><br>
+>![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2307/Documentation/Training%20Result.png)<br><br>
 
 >***
 
 > * Testing Result
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2307/Documentation/Testing%20Result.png)<br><br>
+>![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2307/Documentation/Testing%20Result.png)<br><br>
 
 >***
 
 > * TensorFlow Final Result
 
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2307/Documentation/TensorFlow%20Result.png)<br><br>
+>![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2307/Documentation/TensorFlow%20Result.png)<br><br>
