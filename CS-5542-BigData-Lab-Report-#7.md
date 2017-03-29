@@ -27,7 +27,7 @@
 > There is still a lot of noise in the data so the Absolute Mean Square Difference between training and testing is still high. Some ways to improve is to retrain the data and adjust based on the testing result so the accuracy can be improved. From training and testing plot, we can see that the data is improving (Error is less than the raw data) but still not good enough. There is definitely more training to be done!
 
 
-##[ RESULTS ]
+## [ RESULTS ]
 > * Training Cost
 > <br>
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2307/Documentation/Training%20Cost.png)<br><br>
@@ -49,4 +49,4 @@
 > * TensorFlow Final Result
 
 > <br>
->![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2307/Documentation/TensorFlow%20Result.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2307/Documentation/TensorFlow%20Result.png)<br><br>
