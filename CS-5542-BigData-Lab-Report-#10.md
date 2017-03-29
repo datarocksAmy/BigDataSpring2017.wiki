@@ -19,14 +19,12 @@
 > 
 > ### Final Accuracy for 200 Steps : 92.3% !!!
 > * Accuracy
-> <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Accuracy_Scalars.png)<br><br>
+>![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Accuracy_Scalars.png)<br><br>
 
 > ***
 
 > * Retrain Accuracy
-> <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/REtrain%20Accuracy.png)<br><br>
+>![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/REtrain%20Accuracy.png)<br><br>
 
 > ***
 
