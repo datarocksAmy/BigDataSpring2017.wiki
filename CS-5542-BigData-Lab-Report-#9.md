@@ -17,57 +17,57 @@
 ## [ RESULTS ]
 > * Tensorflow CNN Net
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%239/Tensorflow/Documentation/tensorflowgraph.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2309/Tensorflow/Documentation/tensorflowgraph.png)<br><br>
 > ***
 
 > ### Final Accuracy for 400 Steps : 33%  
 > * Accuracy
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%239/Tensorflow/Documentation/Accuracy_Scalars.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2309/Tensorflow/Documentation/Accuracy_Scalars.png)<br><br>
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%239/Tensorflow/Documentation/Accuracy_Hist.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2309/Tensorflow/Documentation/Accuracy_Hist.png)<br><br>
 
 > ***
 
 > * Convolution Net 1 
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%239/Tensorflow/Documentation/Cov1_Scalars.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2309/Tensorflow/Documentation/Cov1_Scalars.png)<br><br>
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%239/Tensorflow/Documentation/Conv1_Hist.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2309/Tensorflow/Documentation/Conv1_Hist.png)<br><br>
 > ***
 
 > * Convolution Net 2
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%239/Tensorflow/Documentation/Cov2_Scalars.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2309/Tensorflow/Documentation/Cov2_Scalars.png)<br><br>
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%239/Tensorflow/Documentation/Conv2_Hist.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2309/Tensorflow/Documentation/Conv2_Hist.png)<br><br>
 >***
 
 > * Convolution Net Weight
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%239/Tensorflow/Documentation/CovWeight_Scalars.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2309/Tensorflow/Documentation/CovWeight_Scalars.png)<br><br>
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%239/Tensorflow/Documentation/CovWeight_Hist.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2309/Tensorflow/Documentation/CovWeight_Hist.png)<br><br>
 > ***
 
 > * Cross Entropy
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%239/Tensorflow/Documentation/CrossEntropy_Scalars.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2309/Tensorflow/Documentation/CrossEntropy_Scalars.png)<br><br>
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%239/Tensorflow/Documentation/CrossEntropy_Hist.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2309/Tensorflow/Documentation/CrossEntropy_Hist.png)<br><br>
 >***
 
 > * Dropout ReLU
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%239/Tensorflow/Documentation/Dropout_ReLU_Scalars.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2309/Tensorflow/Documentation/Dropout_ReLU_Scalars.png)<br><br>
 
 >***
 
 > * OnConvolution
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%239/Tensorflow/Documentation/onvolution_Scalars.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2309/Tensorflow/Documentation/onvolution_Scalars.png)<br><br>
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%239/Tensorflow/Documentation/oncolution_Hist.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2309/Tensorflow/Documentation/oncolution_Hist.png)<br><br>
 
 >***
 
