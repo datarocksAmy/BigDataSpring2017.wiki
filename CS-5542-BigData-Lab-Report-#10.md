@@ -24,7 +24,7 @@
 > ***
 
 > * Retrain Accuracy
->![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/REtrain%20Accuracy.png)<br><br>
+> ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/REtrain%20Accuracy.png)<br><br>
 
 > ***
 
@@ -35,14 +35,12 @@
 > ***
 
 > * Cross-Entropy
-> <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Cross_Entropy_Scalars.png)<br><br>
+> ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Cross_Entropy_Scalars.png)<br><br>
 
 > ***
 
 > * Final Training Ops
-> <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Final_training_ops_Dist.png)<br><br>
+> ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Final_training_ops_Dist.png)<br><br>
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Final_training_ops_Hist.png)<br><br>
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Final_training_ops_Scalars.png)<br><br>
 
