@@ -15,9 +15,9 @@
 
 
 ## [ RESULTS ]
-> * Tensorflow CNN Net
+> * Tensorflow Main Graph
 > <br>
-![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2309/Tensorflow/Documentation/tensorflowgraph.png)<br><br>
+![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Main%20Graph.png)<br><br>
 > ***
 
 > ### Final Accuracy for 200 Steps : 92.3% !!! 
