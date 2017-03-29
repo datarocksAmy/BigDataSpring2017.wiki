@@ -3,12 +3,11 @@
 ## Retrain Inception Model Final Layer for Image Dataset not covered in class. Report accuracy + Visualizations(Tensor Board) + Report Confusion Matrix for training and validation/testing.
 
 ## [ IMPLEMENTATION ]
-> Re-scale raw images into same pixel sizes, label and build vectors based on datasets. ( 100 X 100 pixel in this project )
-> Split data into Test and Training. 70% Training and 30% for Testing.
-> Since we have a small datasets for three of Kansas City Fountains, I set the 10 Testing Images for each group.
-> The rest of the image goes to training.
-> Run 200 iterations to retrain the inception model final layer.
-
+> * Use pre-trained Inception Model v3 to retrain different filter size of kernel in the pooling layer.
+> * Remove the final layer and train a new one based on our own datasets ( Kansas City Fountains ).
+> * Calculate bottleneck values for each image. --> To perform classification before the final output layer.
+> * Training ( % of images used in current training ) + Validation Accuracy ( % of correct label images ) + Cross-entropy ( how well the learning process is ) are calculated after each 10 iterations.
+> * The accuracy greatly enhanced compared to using only CNN model!
 
 > ### < DATASET >
 > [3 Kansas City Fountains](https://www.dropbox.com/sh/tsxmoym5hiwy8t4/AACv5m80d5OiKLx4HM3V0vkTa?dl=0)
