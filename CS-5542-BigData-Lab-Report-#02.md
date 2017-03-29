@@ -1,6 +1,6 @@
 # SPARK PROGRAMMING - Text Data
 ***
-##[ QUESTION ]
+## [ QUESTION ]
 Write a spark program with an interesting use case using text data as the input and program should have at least 2 Spark Transformations and 2 Spark Actions.
 
 Present your use case in map reduce paradigm as shown below ( for word count ).
@@ -10,7 +10,7 @@ Present your use case in map reduce paradigm as shown below ( for word count ).
 
 ***
 
-##[ IMPLEMENTATION ]
+## [ IMPLEMENTATION ]
 * Import needed library & how to access Spark-> `import org.apache.spark.{SparkConf, SparkContext}`
 * Create an object called "TextDataProcess" and define main as String Array.
 * Initialize Spark -> setMaster and AppName
