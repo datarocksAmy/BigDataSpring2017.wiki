@@ -1,10 +1,10 @@
 # SPARK PROGRAMMING - Machine Learning Tasks : Chimpanzee's Daily Activities
 ***
-##[ QUESTION ]
+## [ QUESTION ]
 ## Q1. Build a Linear Regression Model for selected 2 parameters for chimpanzee's daily movement, activities & interactions. Define your own data sets.
 ***
 
-##[ IMPLEMENTATION ]
+## [ IMPLEMENTATION ]
 * Import needed library & access to Spark.
 * Create an object called "LinearRegressionwithSGD" and define main as String Array.
 * Initialize Spark -> setMaster and AppName.
@@ -25,7 +25,7 @@
 ***
 ## Q2. Implement K-Mean Clustering for the clusters of the chimpanzee's activities. Define your own data sets.
 
-##[ IMPLEMENTATION ]
+## [ IMPLEMENTATION ]
 * Import needed library & access to Spark.
 * Create an object called "kMeansClustering" and define main as String Array.
 * Initialize Spark -> setMaster and AppName.
@@ -40,7 +40,7 @@
 ***
 # Clarifai API - Video Annotation
 
-##[ QUESTION ]
+## [ QUESTION ]
 Build a simple application to give the summary of a video by using Clarifai API.
 Use OpenImg Library to the key-frame images from the Clarifai API.
 
@@ -56,7 +56,7 @@ Use OpenImg Library to the key-frame images from the Clarifai API.
 - Find number of key points.
 * Collect all the main points together and output the results to the mainframe file.
 
-##[ IMPLEMENTATION : ImageAnnotation.java ]
+## [ IMPLEMENTATION : ImageAnnotation.java ]
 * Connect the Clarifai API server by using your own API key and access code to get the token.
 * Access mainframes file.
 * Start doing detail scanned on the image and predict what possible information contains in this image.
