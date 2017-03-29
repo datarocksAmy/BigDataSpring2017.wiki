@@ -47,9 +47,7 @@
 > * Final Training Ops
 > <br>
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Final_training_ops_Dist.png)<br><br>
-> <br>
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Final_training_ops_Hist.png)<br><br>
-> <br>
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Final_training_ops_Scalars.png)<br><br>
 
 >
