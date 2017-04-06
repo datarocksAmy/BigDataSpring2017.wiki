@@ -49,3 +49,8 @@
 ![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2310/Tensorflow/Documentation/Final_training_ops_Scalars.png)<br><br>
 
 >
+
+# Web-based Application ( Tensorflow API )
+## Connect Web application using Python and Tensorflow API
+
+> * I used the `gunicorn` to activate label_image.py to connect with Tensorflow API. When clicking the predict button through the web page, predictions of the image content is run in python tensorflow. Images are the 3 fountains in Kansas City that are used in the group project. The web is giving me predictions of my fountains but somehow the images aren't displaying!.. I would need to clear what's going on with that.
