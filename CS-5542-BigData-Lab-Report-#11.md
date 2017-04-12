@@ -15,3 +15,21 @@
 
 ## [ RESULTS ]
 > [Captions for each image](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2311/Tensorflow%20Show%20%26%20Tell/Documentation/fountainCaptions.txt)
+
+***
+
+# Web-based Q & A
+## [ QUESTION ]
+## Web-based system for answering questions.
+
+## [ IMPLEMENTATION ]
+> * Deploy Tensorflow onto Heroku.
+> * Use Heroku CLI deploy plugin to connect Heroku-CLI to my own account.
+> * After deployment, we can check if the app name is on Heroku.
+> * Import project onto Api.ai
+> * Build UI locally through React-app and starting npm.
+> * Open browser and google conversation to start using application!
+
+## [ RESULTS ]
+> I was stuck after I created the Heroku-CLI and am still trying to connect everything up!
+> [Captions for each image](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2311/Tensorflow%20Show%20%26%20Tell/Documentation/fountainCaptions.txt)
