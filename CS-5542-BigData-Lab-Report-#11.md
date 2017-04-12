@@ -32,4 +32,4 @@
 
 ## [ RESULTS ]
 > I was stuck after I created the Heroku-CLI and am still trying to connect everything up!
-> [Captions for each image](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2311/Tensorflow%20Show%20%26%20Tell/Documentation/fountainCaptions.txt)
+>![](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2311/Web-based%20Q%26A/Documentation/heroku%20client.png)<br><br>
