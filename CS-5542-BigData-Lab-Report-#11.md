@@ -3,8 +3,8 @@
 ## 4 captions for each images of 3 Kansas City Fountains ( Children's Fountain + J.C. Nichols Memorial Fountain + Muse of Missouri ). 
 
 ## [ IMPLEMENTATION ]
-> *Get all the images from the data sets.
-> *Build the inference graph.
+> * Get all the images from the data sets.
+> * Build the inference graph.
 > * 
 > * 
 > *  
