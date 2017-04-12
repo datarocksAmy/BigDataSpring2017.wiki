@@ -8,11 +8,10 @@
 > * Create vocabularies from the vocab_file.
 > * Load the model for checkpoints.
 > *  Write 4 captions of each images to fountainCaptions.txt file.
-> * [Captions for each image](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2311/Tensorflow%20Show%20%26%20Tell/Documentation/fountainCaptions.txt)
 
 > ### < DATASET >
 > [3 Kansas City Fountains](https://www.dropbox.com/sh/tsxmoym5hiwy8t4/AACv5m80d5OiKLx4HM3V0vkTa?dl=0)
 
 
 ## [ RESULTS ]
-> 
+> [Captions for each image](https://github.com/datarocksAmy/BigDataSpring2017/blob/master/BigData-Lab%20Assignment%20%2311/Tensorflow%20Show%20%26%20Tell/Documentation/fountainCaptions.txt)
